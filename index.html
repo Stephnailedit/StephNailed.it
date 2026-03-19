@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StephNailedIt</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #fff0f5, #ffe4ec);
+    color: #444;
+}
+
+header {
+    background: linear-gradient(to right, #ff8fab, #ffc0cb);
+    padding: 40px;
+    text-align: center;
+    color: white;
+}
+
+.logo {
+    font-size: 2.7em;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.watermark {
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+nav {
+    background: #ffd6e0;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    margin: 15px;
+    text-decoration: none;
+    color: #ff4d88;
+    font-weight: bold;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #ff4d88;
+}
+
+.btn {
+    background: #ff4d88;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.card {
+    background: white;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 20px;
+    width: 260px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.gallery img {
+    width: 160px;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+input, select, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 8px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+footer {
+    background: #ffc0cb;
+    padding: 20px;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">💅 StephNailedIt</div>
+    <div class="watermark">Custom Press-On Nails • @Stephnailed.it</div>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#shop">Shop</a>
+    <a href="#sizing">Sizing</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me 💖</h2>
+    <p>
+        Hey! I’m Steph 💕 I create cute, custom press-on nails inspired by TikTok trends, soft glam, and pink aesthetics.  
+        Every set is handmade with love 💅✨
+    </p>
+</section>
+
+<section id="shop">
+    <h2>Pricing 💅</h2>
+
+    <div class="card">
+        <h3>💖 Basic Sets</h3>
+        <p>$15+</p>
+    </div>
+
+    <div class="card">
+        <h3>✨ Custom Sets</h3>
+        <p>$25+</p>
+    </div>
+
+    <div class="card">
+        <h3>💎 XL / Bling Sets</h3>
+        <p>$35+</p>
+    </div>
+</section>
+
+<section id="sizing">
+    <h2>Sizing Guide 📏</h2>
+    <p>
+        Measure your nails using a soft tape or paper strip.  
+        Record each nail in mm (thumb to pinky).
+    </p>
+    <p>
+        Example: 14mm, 10mm, 11mm, 10mm, 8mm
+    </p>
+    <p>
+        Not sure? Order a sizing kit 💖
+    </p>
+</section>
+
+<section id="order">
+    <h2>Custom Order Form 💌</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required><br>
+        <input type="text" placeholder="TikTok Username"><br>
+
+        <select>
+            <option>Choose Shape</option>
+            <option>Short Square</option>
+            <option>Coffin</option>
+            <option>Almond</option>
+            <option>Stiletto</option>
+        </select><br>
+
+        <select>
+            <option>Choose Length</option>
+            <option>Short</option>
+            <option>Medium</option>
+            <option>Long</option>
+            <option>XL</option>
+        </select><br>
+
+        <textarea placeholder="Describe your design 💖"></textarea><br>
+        <input type="text" placeholder="Nail Sizes (e.g. 14,10,11,10,8)"><br>
+
+        <button class="btn" type="button" onclick="submitOrder()">Submit Order</button>
+    </form>
+</section>
+
+<section id="contact">
+    <h2>Payment & Contact 💳</h2>
+    <p>💖 Payment Methods:</p>
+    <p>Cash App: $YourCashApp</p>
+    <p>(Send after confirmation)</p>
+
+    <p>📲 TikTok: @Stephnailed.it</p>
+    <p>DM to confirm your order!</p>
+</section>
+
+<footer>
+    <p>© 2026 StephNailedIt 💅 | Handmade with love</p>
+</footer>
+
+<script>
+function submitOrder() {
+    alert("Order submitted! 💖 Now DM @Stephnailed.it to confirm & send payment.");
+}
+</script>
+
+</body>
+</html>
